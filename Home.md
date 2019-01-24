@@ -25,11 +25,11 @@ The goal of Lab 1 is to learn how to use the test equipment and to make sure it 
 6. Meausre V1, V2, and the 5 V with the DMM.
 7. Set the Function Generatoe and measure the amplitude and
 frequency of the wave 5 different ways:
-``1) “Counting squares” on the oscilloscope screen
-``2) Using the moveable cursors on the oscilloscope
-``3) Using the measurement features of the oscilloscope
-``4) Generic DMM
-``5) Fluke DMM. 
+   1) “Counting squares” on the oscilloscope screen
+   2) Using the moveable cursors on the oscilloscope
+   3) Using the measurement features of the oscilloscope
+   4) Generic DMM
+   5) Fluke DMM. 
 # Test Results
 What are your results?
 # Discussion
