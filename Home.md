@@ -31,6 +31,6 @@ frequency of the wave 5 different ways:
    4) Generic DMM
    5) Fluke DMM. 
 # Test Results
-What are your results?
+![](https://imgur.com/a/MpPWtLU)
 # Discussion
 Did you make any design decisions that had an impact on the results? How did they impact the results? What do the results mean?
